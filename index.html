@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ryo Name | Personal Space</title>
+    <!-- Google Fonts para sa aesthetic typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Dancing+Script:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+    <!-- SIDEBAR NAVIGATION -->
+    <aside class="sidebar">
+    <div class="brand">
+    <h2>My Space <i class="fa-solid fa-heart"></i></h2>
+    <p>A LITTLE MORE ABOUT ME</p>
+</div>
+
+    <nav class="nav-menu">
+    <button class="nav-btn active" data-target="home">
+    <i class="fa-solid fa-house"></i> Home
+</button>
+    <button class="nav-btn" data-target="about">
+    <i class="fa-regular fa-user"></i> About Me
+    </button>
+    <button class="nav-btn" data-target="education">
+<i class="fa-solid fa-graduation-cap"></i> Education
+                </button>
+                <button class="nav-btn" data-target="interests">
+                    <i class="fa-regular fa-heart"></i> Interests
+                </button>
+                <button class="nav-btn" data-target="skills">
+                    <i class="fa-solid fa-chart-simple"></i> Skills
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p class="script-quote">Good things<br>take time</p>
+                <span>♡</span>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT AREA -->
+        <main class="main-content">
+            <!-- Top Bar -->
+            <header class="top-bar">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Welcome to Ryo's space..." readonly>
+                </div>
+               
+            </header>
+
+            <!-- 1. HOME SECTION -->
+            <section id="home" class="page-section active">
+                <div class="hero-banner">
+                    <div class="hero-pic-wrapper">
+                        <img src="c:\Users\Ana\OneDrive\Pictures\5b3e4d72-8cdb-4a60-b7ab-aff56efda37e.jpg" alt="Ryo Name">
+                        <span class="cam-badge"><i class="fa-solid fa-camera"></i></span>
+                    </div>
+                    <div class="hero-text">
+                        <span class="greeting">Hi, I'm</span>
+                        <h1>Ryo Name <span class="heart-outline">♡</span></h1>
+                        <p class="tagline">GAMER • CHESS PLAYER • BSIT STUDENT</p>
+                        <p class="bio-short">
+                            I'm a 19-year-old.   
+                            IT student from Mendez, Cavite.  
+                            I love travelling, playing games and playing strategy games.   
+                            Welcome to my website!
+                        </p>
+                        <div class="hero-actions">
+                            <button class="btn-primary" onclick="navigateTo('about')">Get to Know Me <i class="fa-solid fa-arrow-right"></i></button>
+                            <button class="btn-secondary" onclick="navigateTo('skills')"><i class="fa-solid fa-code"></i> View Skills </button>
+                </div>
+                </div>
+                </div>
+
+                <!-- Quick Navigation Cards sa baba ng Home -->
+                <div class="quick-cards">
+                    <div class="q-card" onclick="navigateTo('about')">
+                        <div class="q-icon"><i class="fa-regular fa-user"></i></div>
+                        <h3>About Me</h3>
+                        <p>Get to know me more — my background, age, and hometown.</p>
+                        <span class="arrow-circle"><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                    <div class="q-card" onclick="navigateTo('education')">
+                        <div class="q-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h3>Education</h3>
+                        <p>My academic journey as a BSIT student at CvSU Silang.</p>
+                        <span class="arrow-circle"><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                    <div class="q-card" onclick="navigateTo('interests')">
+                        <div class="q-icon"><i class="fa-regular fa-heart"></i></div>
+                        <h3>Interests</h3>
+                        <p>Playing games, chess, and things that keep me inspired.</p>
+                        <span class="arrow-circle"><i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                    <div class="q-card" onclick="navigateTo('skills')">
+                    <div class="q-icon"><i class="fa-solid fa-chart-simple"></i></div>
+                    <h3>Skills</h3>
+                    <p>A mix of basic web development and problem-solving skills.</p>
+                    <span class="arrow-circle"><i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+                </div>
+                </section>
+
+            <!-- 2. ABOUT ME SECTION -->
+            <section id="about" class="page-section">
+                <div class="section-header">
+                    <h2>About Me</h2>
+                    <p>MORE THAN JUST A NAME ♡</p>
+                </div>
+
+                    <div class="about-grid">
+                    <div class="about-photo-card">
+                    <img src="c:\Users\Ana\OneDrive\Pictures\5b3e4d72-8cdb-4a60-b7ab-aff56efda37e.jpg" alt="Ryo About Photo">
+                    <div class="photo-overlay-text">Just a student with big dreams ♡</div>
+                </div>
+
+                    <div class="about-details">
+                    <h3>Hi, I'm <br><span>Ryo Name</span></h3>
+                    <p class="about-desc">
+                    I am a passionate 19-year-old BSIT student currently living in Mendez, Cavite. I enjoy spending my free time playing video games and sharpening my mind through chess. I believe in continuous learning and taking things one step at a time.
+                </p>
+
+                    <div class="info-list">
+                    <div class="info-item">
+                    <div class="info-icon"><i class="fa-regular fa-user"></i></div>
+                <div>
+                    <small>Age</small>
+                    <strong>19 Years Old</strong>
+                </div>
+                </div>
+                    <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                    <small>Location</small>
+                    <strong>Mendez, Cavite</strong>
+                </div>
+                </div>
+                    <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-gamepad"></i></div>
+                <div>
+                    <small>Hobbies</small>
+                    <strong>Playing Games & Chess</strong>
+                </div>
+                </div>
+                    <div class="info-item">
+                    <div class="info-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div>
+                    <small>Course</small>
+                    <strong>BS Information Technology</strong>
+                </div>
+                </div>
+                </div>
+                </div>
+                </div>
+
+                <div class="bottom-quote">
+                    “ A simple person with big dreams. ”
+                </div>
+            </section>
+
+            <!-- 3. EDUCATION SECTION -->
+            <section id="education" class="page-section">
+                <div class="section-header">
+                    <h2>Education</h2>
+                    <p>MY ACADEMIC JOURNEY ♡</p>
+                </div>
+
+                <div class="timeline-card">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="t-icon active"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div class="t-content">
+                                <span class="year">Present</span>
+                                <h4>Bachelor of Science in Information Technology (BSIT)</h4>
+                                <p>Cavite State University - Silang Campus</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="t-icon"><i class="fa-solid fa-book-open"></i></div>
+                            <div class="t-content">
+                                <span class="year">Senior High School</span>
+                                <h4>Science, Technology, Engineering, and Mathematics (STEM)</h4>
+                                <p>Olivarez College Tagaytay</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="t-icon"><i class="fa-solid fa-school"></i></div>
+                            <div class="t-content">
+                                <span class="year">Junior High School</span>
+                                <h4>High School Diploma</h4>
+                                <p>Tagaytay City Integrated School</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bottom-quote">
+                    “ Education is not just about grades, but about building a better version of yourself. ”
+                </div>
+            </section>
+
+            <!-- 4. INTERESTS SECTION -->
+            <section id="interests" class="page-section">
+                <div class="section-header">
+                    <h2>My Interests</h2>
+                    <p>THINGS THAT MAKE ME HAPPY ♡</p>
+                </div>
+
+                <div class="interests-grid">
+                    <div class="interest-card">
+                        <img src="c:\Users\Ana\Downloads\6f97e7c2-7b30-479b-b485-c7b6534a3760.jpg" alt="Gaming">
+                        <div class="i-text">
+                            <h4>Gaming</h4>
+                            <p>Fun, strategy, and exploring new worlds.</p>
+                        </div>
+                    </div>
+                    <div class="interest-card">
+                        <img src="c:\Users\Ana\Downloads\27565652-247c-44c3-aaea-8d2d343fa3a2.jpg" alt="Chess">
+                        <div class="i-text">
+                            <h4>Chess</h4>
+                            <p>Sharpening focus, patience, and tactics.</p>
+                        </div>
+                    </div>
+                    <div class="interest-card">
+                        <img src="c:\Users\Ana\Downloads\1b427103-34bb-4936-b4c2-6a5c222cdff5.jpg" alt="Technology">
+                        <div class="i-text">
+                            <h4>Technology</h4>
+                            <p>Learning how websites and apps work.</p>
+                        </div>
+                    </div>
+                    <div class="interest-card">
+                        <img src="c:\Users\Ana\Downloads\09a80bfe-938d-4c06-9c46-06f5d37c6951.jpg" alt="Music">
+                        <div class="i-text">
+                            <h4>Music</h4>
+                            <p>A soundtrack for relaxing and studying.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bottom-quote">
+                    “ Do more of what makes you happy. ”
+                </div>
+            </section>
+
+            <!-- 5. SKILLS SECTION -->
+            <section id="skills" class="page-section">
+                <div class="section-header">
+                    <h2>My Skills</h2>
+                    <p>A LITTLE BIT OF EVERYTHING ♡</p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Technical Skills -->
+                    <div class="skill-box">
+                        <h3>Technical Skills</h3>
+                        <div class="skill-bar-item">
+                            <div class="sb-label"><span>HTML</span><span>75%</span></div>
+                            <div class="progress-bg"><div class="progress-fill" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="sb-label"><span>CSS</span><span>70%</span></div>
+                            <div class="progress-bg"><div class="progress-fill" style="width: 80%;"></div></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="sb-label"><span>JavaScript (Basic)</span><span>65%</span></div>
+                            <div class="progress-bg"><div class="progress-fill" style="width: 65%;"></div></div>
+                        </div>
+                        <div class="skill-bar-item">
+                            <div class="sb-label"><span>Basic Programming</span><span>75%</span></div>
+                            <div class="progress-bg"><div class="progress-fill" style="width: 75%;"></div></div>
+                        </div>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="skill-box">
+                        <h3>Soft Skills</h3>
+                        <div class="soft-skills-grid">
+                            <div class="soft-item">
+                                <div class="soft-circle"><i class="fa-solid fa-chess-knight"></i></div>
+                                <span>Strategic Thinking</span>
+                            </div>
+                            <div class="soft-item">
+                                <div class="soft-circle"><i class="fa-regular fa-lightbulb"></i></div>
+                                <span>Problem Solving</span>
+                            </div>
+                            <div class="soft-item">
+                                <div class="soft-circle"><i class="fa-solid fa-users"></i></div>
+                                <span>Teamwork</span>
+                            </div>
+                            <div class="soft-item">
+                                <div class="soft-circle"><i class="fa-regular fa-clock"></i></div>
+                                <span>Time Management</span>
+                            </div>
+                            <div class="soft-item">
+                                <div class="soft-circle"><i class="fa-solid fa-arrows-rotate"></i></div>
+                                <span>Adaptability</span>
+                            </div>
+                            <div class="soft-item">
+                                <div class="soft-circle"><i class="fa-regular fa-comments"></i></div>
+                                <span>Communication</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bottom-quote">
+                    “ Skills grow when you step out of your comfort zone. ”
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
